@@ -14,6 +14,7 @@ import SendMoneyIreland from './pages/SendMoneyIreland.jsx'
 import SendMoneyItaly from './pages/SendMoneyItaly.jsx'
 import SendMoneyUK from './pages/SendMoneyUK.jsx'
 import SendMoneyPhilippines from './pages/SendMoneyPhilippines.jsx'
+import { WalletCashBackTerms, WalletCashBackRates, OnlineSecurityAwarenessGuide, BpspBuyerAddendum, DepositInsurance } from './pages/CashBackPages.jsx'
 import NotFound from './pages/NotFound.jsx'
 import BookDemoModal from './components/BookDemoModal.jsx'
 
@@ -34,6 +35,11 @@ createRoot(document.getElementById('root')).render(
         <Route path="/send-money-italy" element={<SendMoneyItaly />} />
         <Route path="/send-money-uk" element={<SendMoneyUK />} />
         <Route path="/send-money-philippines" element={<SendMoneyPhilippines />} />
+        <Route path="/wallet-cash-back-terms" element={<WalletCashBackTerms />} />
+        <Route path="/wallet-cash-back-rates" element={<WalletCashBackRates />} />
+        <Route path="/online-security-awareness-guide" element={<OnlineSecurityAwarenessGuide />} />
+        <Route path="/bpsp-buyer-addendum" element={<BpspBuyerAddendum />} />
+        <Route path="/deposit-insurance" element={<DepositInsurance />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </Router>
