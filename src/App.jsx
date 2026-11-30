@@ -1370,6 +1370,7 @@ function App() {
                 <li><a href="/privacy-policy.html" className="text-gray-300 hover:text-green-400 transition-colors">Privacy Policy</a></li>
                 <li><a href="/terms-and-condition.html" className="text-gray-300 hover:text-green-400 transition-colors">Terms and condition</a></li>
                 <li><a href="/cookie-policy.html" className="text-gray-300 hover:text-green-400 transition-colors">Cookie Policy</a></li>
+                <li><a href="/online-security-awareness-guide" className="text-gray-300 hover:text-green-400 transition-colors">Security Awareness Guide</a></li>
               </ul>
             </div>
           </div>
@@ -1384,6 +1385,9 @@ function App() {
           <div className="border-t border-gray-700 mt-8 pt-6">
 <p className="text-gray-500 text-xs leading-relaxed">
     Zil Money is a financial technology company, not a bank. Banking and money movement services are provided through partner financial institutions and licensed service providers. FDIC insurance coverage applies only to eligible deposit products and accounts, and is subject to applicable terms, conditions, limitations, and requirements. Additional information regarding partner institutions, products, and services is available in the applicable terms and agreements.
+</p>
+<p className="text-gray-500 text-xs leading-relaxed mt-3">
+    Cash back rate is variable and is 3.00% per year as of November 9, 2026. Zil Money may change the rate, set a balance cap, or change any other Program term at any time and at its discretion, including in response to changes in the federal funds rate. The current rate and its effective date are posted at <a href="/wallet-cash-back-rates" className="underline hover:text-white">wallet-cash-back-rates</a>. Cash back accrues daily on your full eligible wallet balance and is credited to your wallet by the 5th business day of the next month. Card payments settling through your wallet, and pending, held or disputed funds, do not earn cash back. Cash back is a reward paid by Zil Money Corporation; it is not interest and is not paid by any bank. See the <a href="/wallet-cash-back-terms" className="underline hover:text-white">Cash Back Program Terms</a>.
 </p>
           </div>
         </div>
