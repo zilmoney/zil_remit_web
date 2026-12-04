@@ -14,7 +14,8 @@ import SendMoneyIreland from './pages/SendMoneyIreland.jsx'
 import SendMoneyItaly from './pages/SendMoneyItaly.jsx'
 import SendMoneyUK from './pages/SendMoneyUK.jsx'
 import SendMoneyPhilippines from './pages/SendMoneyPhilippines.jsx'
-import { WalletCashBackTerms, WalletCashBackRates, OnlineSecurityAwarenessGuide, BpspBuyerAddendum, DepositInsurance } from './pages/CashBackPages.jsx'
+// WalletCashBackTerms and WalletCashBackRates are hidden from live for now; page files stay in src/pages/CashBackPages.jsx.
+import { OnlineSecurityAwarenessGuide, BpspBuyerAddendum, DepositInsurance } from './pages/CashBackPages.jsx'
 import NotFound from './pages/NotFound.jsx'
 import BookDemoModal from './components/BookDemoModal.jsx'
 
@@ -35,8 +36,8 @@ createRoot(document.getElementById('root')).render(
         <Route path="/send-money-italy" element={<SendMoneyItaly />} />
         <Route path="/send-money-uk" element={<SendMoneyUK />} />
         <Route path="/send-money-philippines" element={<SendMoneyPhilippines />} />
-        <Route path="/wallet-cash-back-terms" element={<WalletCashBackTerms />} />
-        <Route path="/wallet-cash-back-rates" element={<WalletCashBackRates />} />
+        {/* Hidden from live: <Route path="/wallet-cash-back-terms" element={<WalletCashBackTerms />} /> */}
+        {/* Hidden from live: <Route path="/wallet-cash-back-rates" element={<WalletCashBackRates />} /> */}
         <Route path="/online-security-awareness-guide" element={<OnlineSecurityAwarenessGuide />} />
         <Route path="/bpsp-buyer-addendum" element={<BpspBuyerAddendum />} />
         <Route path="/deposit-insurance" element={<DepositInsurance />} />
