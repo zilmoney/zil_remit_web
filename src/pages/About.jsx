@@ -99,23 +99,8 @@ function About() {
               </div>
             </div>
 
-            {/* Team Member 3 - Sudheesh PM */}
-            <div className="flex flex-col md:flex-row items-center gap-8 bg-gray-50 rounded-lg p-8">
-              <div className="flex-shrink-0">
-                <img src="/about-images/sudheesh-pm.webp" alt="Sudheesh PM" className="w-48 h-48 rounded-full object-cover border-4 border-yellow-400" />
-              </div>
-              <div className="flex-1">
-                <h3 className="text-2xl font-bold text-gray-900 mb-1">Sudheesh PM</h3>
-                <p className="text-blue-900 font-semibold mb-1">Chief Technology Officer</p>
-                <p className="text-gray-600 mb-4">Annamalai University</p>
-                <p className="text-gray-700">
-                  Sudheesh has more than two decades of experience in Product development and RnD. During his long career, he was involved in High Volume Throughput Computing and integrating with different forms and sizes of data. He believes that people unknowingly made their life complex, and most of these complexities can be reduced by automating things around them. A firm believer in the metrics, he believes that what matters needs to be measured, analyzed, and monitored. An ardent believer in technology he always challenges himself with the latest happenings in this space.
-                </p>
-              </div>
-            </div>
-
             {/* Team Member 4 - Afzal Modak */}
-            <div className="flex flex-col md:flex-row-reverse items-center gap-8 bg-gray-50 rounded-lg p-8">
+            <div className="flex flex-col md:flex-row items-center gap-8 bg-gray-50 rounded-lg p-8">
               <div className="flex-shrink-0">
                 <img src="/about-images/afzal-modak.webp" alt="Afzal Modak" className="w-48 h-48 rounded-full object-cover border-4 border-blue-400" />
               </div>
@@ -125,20 +110,6 @@ function About() {
                 <p className="text-gray-600 mb-4">Indian Institute of Technology, Mumbai, Pace University</p>
                 <p className="text-gray-700">
                   Afzal Modak is a seasoned finance executive with a distinguished career in managing large-scale financial operations and strategic investments. His experience includes serving as CFO at GE Capital, where he oversaw multi-billion-dollar financial operations, and as a partner at GSV Investment Fund, where he focused on high-growth technology companies. Afzal's deep understanding of financial strategy, capital markets, and investment management is critical to 's growth strategy and its pursuit of securing the necessary capital to scale the business.
-                </p>
-              </div>
-            </div>
-
-            {/* Team Member 5 - Mohanraj Makkuni */}
-            <div className="flex flex-col md:flex-row items-center gap-8 bg-gray-50 rounded-lg p-8">
-              <div className="flex-shrink-0">
-                <img src="/about-images/mohanraj-makkuni.webp" alt="Mohanraj Makkuni" className="w-48 h-48 rounded-full object-cover border-4 border-purple-400" />
-              </div>
-              <div className="flex-1">
-                <h3 className="text-2xl font-bold text-gray-900 mb-1">Mohanraj Makkuni</h3>
-                <p className="text-blue-900 font-semibold mb-1">Chief Marketing Officer</p>
-                <p className="text-gray-700">
-                  Mohanraj Makkuni brings a remarkable combination of strategic vision, global leadership, and a profound understanding of enterprise dynamics to his role as Chief Marketing Officer at . Tasked with cultivating and strengthening relationships with large-scale businesses, Mohan plays a pivotal role in aligning 's innovative fintech solutions with the evolving needs of enterprise clients. His mission is to position  as the leading payment solutions partner for businesses worldwide.
                 </p>
               </div>
             </div>
